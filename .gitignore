@@ -1,0 +1,21 @@
+# Fichiers système et IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers temporaires
+*.log
+*.tmp
+.cache/
+
+# Node modules (si vous ajoutez Node.js plus tard)
+node_modules/
+package-lock.json
+
+# Fichiers de backup
+*.bak
+*.backup

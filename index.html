@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio professionnel - Président de la société Agile, développeur et consultant freelance">
+    <meta name="author" content="Aghilas">
+    <title>Aghilas - Portfolio Professionnel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Aghilas</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#company" class="nav-link">Société Agile Tech</a></li>
+                <li><a href="#experience" class="nav-link">Expérience</a></li>
+                <li><a href="#skills" class="nav-link">Compétences</a></li>
+                <li><a href="#education" class="nav-link">Formation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <img src="photo-profil.jpg" alt="Photo de profil Aghilas" class="hero-image">
+            </div>
+            <h1 class="hero-title">
+                Bonjour, je suis <span class="gradient-text">Aghilas</span>
+            </h1>
+            <p class="hero-subtitle">Lead Tech / Release Manager | Expert Java Spring Boot & Cloud Native | Président
+                de la société Agile Tech</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Me Contacter</a>
+                <a href="#experience" class="btn btn-secondary">Voir mon CV</a>
+            </div>
+            <div class="hero-social">
+                <a href="https://fr.linkedin.com/in/aghilas92" target="_blank" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">À Propos de Moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        Lead Tech et Release Manager passionné par l'innovation technologique et l'excellence
+                        opérationnelle.
+                    </p>
+                    <p>
+                        Avec <strong>plus de 8 ans d'expérience</strong> dans le développement logiciel et
+                        l'architecture cloud,
+                        j'interviens sur des projets à forts enjeux dans des environnements agiles et cloud native.
+                        Expert en <strong>Java Spring Boot</strong>, <strong>Angular</strong>, et
+                        <strong>DevOps</strong>,
+                        je maîtrise l'ensemble du cycle de vie applicatif : du cadrage technique à la mise en
+                        production.
+                    </p>
+                    <p>
+                        En tant que <strong>président de la société Agile Tech</strong>, j'ai accompagné <strong>plus de
+                            5
+                            clients</strong>
+                        dans leur transformation digitale, en livrant des solutions robustes, scalables et innovantes.
+                        Mon expertise couvre l'architecture logicielle, l'automatisation CI/CD (GitLab, Jenkins),
+                        le cloud (OpenShift, Cloud Foundry), et l'intégration d'intelligence artificielle.
+                    </p>
+                    <p>
+                        Spécialisé dans les secteurs <strong>Banque, Assurance et Télécommunications</strong>,
+                        je combine vision technique, leadership d'équipe et innovation continue pour créer de la valeur.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number">8+</h3>
+                            <p class="stat-label">Années d'expérience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">20+</h3>
+                            <p class="stat-label">Projets livrés</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">5+</h3>
+                            <p class="stat-label">Clients satisfaits</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Section -->
+    <section id="company" class="section company">
+        <div class="container">
+            <h2 class="section-title">Société Agile Tech</h2>
+            <div class="company-content">
+                <div class="company-card glass">
+                    <div class="company-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Excellence & Innovation</h3>
+                    <p class="company-description">
+                        En tant que président et unique salarié de la société Agile Tech, je propose des services
+                        de développement et de conseil en freelance. Ma structure me permet d'offrir une
+                        flexibilité optimale tout en maintenant un haut niveau d'expertise et de professionnalisme.
+                    </p>
+                    <div class="company-services">
+                        <h4>Services Proposés</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Développement Full Stack (Vue.js, Spring Boot, Node.js)
+                            </li>
+                            <li><i class="fas fa-check"></i> Architecture & Conception de solutions</li>
+                            <li><i class="fas fa-check"></i> Conseil en transformation digitale</li>
+                            <li><i class="fas fa-check"></i> Formation & Accompagnement</li>
+                            <li><i class="fas fa-check"></i> Gestion de projet Agile</li>
+                        </ul>
+                    </div>
+                    <div class="company-info">
+                        <div class="info-item">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Président & Fondateur</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-building"></i>
+                            <span>Structure Freelance</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Disponible pour missions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">Expérience Professionnelle</h2>
+            <div class="timeline">
+                <!-- Groupama G2S -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass">
+                        <div class="timeline-header">
+                            <h3>Lead Tech / Release Manager</h3>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 10/2022 - Présent</span>
+                        </div>
+                        <h4 class="timeline-company">Groupama G2S</h4>
+                        <p class="timeline-description">
+                            Intervention en tant que Lead Tech et Release Manager sur des projets à forts enjeux, dans
+                            un contexte agile et cloud native.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li>Cadrage technique des projets en collaboration avec les équipes métiers et clients</li>
+                            <li>Accompagnement des équipes de développement : bonnes pratiques, revue de code, montée en
+                                compétences</li>
+                            <li>Mise en place de veilles technologiques et innovation continue</li>
+                            <li>Architecture hexagonale (DDD) et bonnes pratiques de conception</li>
+                            <li>Gestion des releases et automatisation des chaînes CI/CD GitLab</li>
+                            <li>Déploiement et exploitation des applications sur environnement cloud OpenShift</li>
+                            <li>Gestion du stockage et des flux de données via S3 Buckets et streaming Kafka</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Vue 3</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Architecture Hexagonale</span>
+                            <span class="tag">OpenShift</span>
+                            <span class="tag">GitLab CI/CD</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">Redis</span>
+                            <span class="tag">Kafka</span>
+                            <span class="tag">S3 Buckets</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visiativ -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass">
+                        <div class="timeline-header">
+                            <h3>Expert Technique Java Spring Boot</h3>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 12/2021 - 10/2022</span>
+                        </div>
+                        <h4 class="timeline-company">Visiativ - R&D</h4>
+                        <p class="timeline-description">
+                            Développement de nouvelles API REST pour l'ERP Audros et refonte de l'architecture
+                            logicielle.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li>Refonte complète des points d'entrée JSP en API REST</li>
+                            <li>Mise en place d'un archétype logiciel côté back</li>
+                            <li>Création d'une nouvelle API d'authentification Bearer Token</li>
+                            <li>Étude et mise en place d'un serveur d'authentification (Keycloak)</li>
+                            <li>Mise en place de tests d'intégration (Karate, Cucumber)</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">API REST</span>
+                            <span class="tag">Keycloak</span>
+                            <span class="tag">Karate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orange -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass">
+                        <div class="timeline-header">
+                            <h3>Ingénieur Développeur FullStack</h3>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 11/2019 - 11/2021</span>
+                        </div>
+                        <h4 class="timeline-company">Ausy / Orange - Télécom</h4>
+                        <p class="timeline-description">
+                            Développement de solutions FullStack (Java Spring, Angular) pour Orange, incluant deux
+                            projets majeurs.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li><strong>Orchestrateur de notifications :</strong> API asynchrone (Spring Boot) de
+                                notifications sortantes (mail, SMS)</li>
+                            <li>Architecture logicielle, swagger OpenAPI 3.0, Spring Cloud Stream, RabbitMQ</li>
+                            <li><strong>SI Compliance :</strong> Application Workflow (Spring Boot + Angular 8) pour
+                                suivi des obligations BLC</li>
+                            <li>Mise en place CI/CD (GitLab CI, Cloud Foundry), Amazon S3, ElasticSearch/Kibana</li>
+                            <li>Tests unitaires et d'intégration (Mockito, Karate, Karma, Jasmine)</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Angular 8</span>
+                            <span class="tag">Cloud Foundry</span>
+                            <span class="tag">RabbitMQ</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BNP Paribas -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass">
+                        <div class="timeline-header">
+                            <h3>Développeur FullStack</h3>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 04/2017 - 11/2019</span>
+                        </div>
+                        <h4 class="timeline-company">GFI - BNP Paribas</h4>
+                        <p class="timeline-description">
+                            Développement de logiciels et web services pour BNP Paribas dans le secteur bancaire.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li>Analyse des besoins clients et mise en place des spécifications</li>
+                            <li>Architecture des nouveaux projets et scripts d'automatisation</li>
+                            <li>Participation à la mise en place de la méthodologie agile</li>
+                            <li>Développement de web services Java/Spring</li>
+                            <li>Veille technologique au sein de la cellule technique</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Java 8</span>
+                            <span class="tag">Spring</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">Ansible</span>
+                            <span class="tag">Shell</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Compétences Techniques</h2>
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Vue.js</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Angular 8</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML/CSS/JavaScript</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>TypeScript</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Java / Kotlin</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Spring (Boot, Cloud, Data)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>C# / VB.Net</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>PHP / Symfony</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Go / Perl</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Bases de Données</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MySQL / MariaDB</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>PostgreSQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Oracle</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MongoDB</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps & Cloud -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>DevOps & Cloud</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git / GitLab CI</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>OpenShift / Cloud Foundry</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Jenkins / CI/CD</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Docker</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Ansible</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testing & Tools -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Testing & Outils</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Mockito / JUnit</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Karate / Cucumber</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Jasmine / Karma</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>ElasticSearch / Kibana</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Messaging & Middleware -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Messaging & Middleware</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>RabbitMQ</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Apache / Tomcat</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Websphere</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & LLM -->
+                <div class="skill-category glass">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>IA & LLM</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>OpenAI APIs</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>GitHub Copilot</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>LLMs Integration</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>n8n Workflows</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title">Formation</h2>
+            <div class="education-grid">
+                <!-- Master 2 -->
+                <div class="education-card glass">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Master 2 Ingénierie Logiciel pour Internet</h3>
+                    <h4>Université d'Artois</h4>
+                    <p class="education-date"><i class="fas fa-calendar"></i> 2016 - 2017</p>
+                    <p class="education-description">
+                        Spécialisation en ingénierie logicielle pour le web et les applications internet.
+                        Formation approfondie en développement web, architecture logicielle et méthodologies agiles.
+                    </p>
+                </div>
+
+                <!-- Secteurs d'activité -->
+                <div class="education-card glass">
+                    <div class="education-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Secteurs d'Expertise</h3>
+                    <h4>Domaines professionnels</h4>
+                    <p class="education-date"><i class="fas fa-building"></i> Expérience multi-secteurs</p>
+                    <ul class="certification-list">
+                        <li><i class="fas fa-check"></i> Banque & Assurance</li>
+                        <li><i class="fas fa-check"></i> Télécommunications</li>
+                        <li><i class="fas fa-check"></i> Édition de logiciels</li>
+                    </ul>
+                </div>
+
+                <!-- Méthodologies -->
+                <div class="education-card glass">
+                    <div class="education-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Méthodologies</h3>
+                    <h4>Gestion de projet</h4>
+                    <p class="education-date"><i class="fas fa-cogs"></i> Pratiques professionnelles</p>
+                    <ul class="certification-list">
+                        <li><i class="fas fa-check"></i> Agile / Scrum</li>
+                        <li><i class="fas fa-check"></i> Cycle en V</li>
+                        <li><i class="fas fa-check"></i> DevOps / CI/CD</li>
+                        <li><i class="fas fa-check"></i> Anglais technique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <p class="section-subtitle">
+                Une question ? Un projet ? N'hésitez pas à me contacter !
+            </p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item glass">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <a href="mailto:agiletech69330@gmail.com">agiletech69330@gmail.com</a>
+                    </div>
+                    <div class="contact-item glass">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Téléphone</h3>
+                        <a href="tel:+33782668153">07 82 66 81 53</a>
+                    </div>
+                    <div class="contact-item glass">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Localisation</h3>
+                        <p>Lyon, France</p>
+                    </div>
+                    <div class="contact-item glass">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <a href="https://fr.linkedin.com/in/aghilas92" target="_blank">aghilas92</a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="07 12 34 56 78">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Envoyer le message
+                    </button>
+                    <div class="form-message" id="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Aghilas - Société Agile Tech. Tous droits réservés.</p>
+                <div class="footer-social">
+                    <a href="https://fr.linkedin.com/in/aghilas92" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin"></i></a>
+                    <a href="mailto:agiletech69330@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
